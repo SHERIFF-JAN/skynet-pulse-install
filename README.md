@@ -3,7 +3,7 @@
 One-line install for OpenWrt routers. Requires an **installation password** (ask the owner).
 
 ```sh
-sh -c "$(wget -qO- https://raw.githubusercontent.com/tkmw1985/tkmw1985-pulse-install/main/install.sh)"
+sh -c "$(wget -qO- https://raw.githubusercontent.com/SHERIFF-JAN/skynet-pulse-install/main/install.sh)"
 # Installation password: ****
 ```
 

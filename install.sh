@@ -6,14 +6,14 @@
 #  then runs it. No GitHub token needed. The encrypted blob is
 #  useless without the password.
 #
-#     sh -c "$(wget -qO- https://raw.githubusercontent.com/tkmw1985/tkmw1985-pulse-install/main/install.sh)"
+#     sh -c "$(wget -qO- https://raw.githubusercontent.com/SHERIFF-JAN/skynet-pulse-install/main/install.sh)"
 #     Installation password: ****
 #
 #  Non-interactive:  PULSE_PASS=... sh install.sh
 # ==================================================================
 set -u
 
-BASE="https://raw.githubusercontent.com/tkmw1985/tkmw1985-pulse-install/main"
+BASE="https://raw.githubusercontent.com/SHERIFF-JAN/skynet-pulse-install/main"
 MIRROR="${PULSE_MIRROR:-}"
 PASS="${PULSE_PASS:-}"
 
