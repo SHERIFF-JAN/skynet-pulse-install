@@ -81,7 +81,10 @@ SROW=$(awk -v a="scanner-$RARCH" '$1==a{print; exit}' "$TMP/manifest.txt")
 # ---- 4. password ------------------------------------------------
 if [ -z "$PASS" ]; then
   printf "Installation password: "
-  stty -echo 2>/dev/null; IFS= read -r PASS; stty echo 2>/dev/null; echo
+  # stock OpenWrt has no stty: hide the input with ash's read -s when available
+  if (echo x | read -rs _) 2>/dev/null; then IFS= read -rs PASS
+  else stty -echo 2>/dev/null; IFS= read -r PASS; stty echo 2>/dev/null; fi
+  echo
 fi
 [ -n "$PASS" ] || die "Installation password required."
 export PULSE_PASS="$PASS"   # openssl reads it from the environment, not from the command line
